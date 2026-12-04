@@ -10,8 +10,9 @@ Below is a brief summary of my professional moment:
 ##
 
 <div style="display: inline_block" align="center">
-  <img height="150em"  src="https://github-readme-stats.vercel.app/api?username=csilva86&show_icons=true&theme=transparent" />
-  <img height="150em"  src="https://github-readme-stats.vercel.app/api/top-langs/?username=csilva86&layout=compact&theme=transparent" />
+  <!-- <img height="150em"  src="https://github-readme-stats.vercel.app/api?username=csilva86&show_icons=true&theme=transparent" />
+  <img height="150em"  src="https://github-readme-stats.vercel.app/api/top-langs/?username=csilva86&layout=compact&theme=transparent" /> -->
+  <img height="150em"  src="https://stats-svg.vercel.app/api/github-status?username=csilva86" />
 </div>
 
 ##
